@@ -1,0 +1,95 @@
+
+  
+
+  :root{
+    --font-body: 'YourFont', ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    --bg: #fff;
+    --fg: #000;
+    --muted:#666;
+    --line:#d8d8d8;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family: var(--font-body);
+    color:var(--fg);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    line-height:1.4;
+  }
+
+  .screen{display:none; min-height:100vh; padding:24px}
+  .screen.active{display:block}
+
+
+/* intro*/ 
+ .intro-wrap{max-width:720px; margin:10vh auto 0}
+  .title{font-size:clamp(28px,5vw,48px); font-weight:700; margin:0 0 8px}
+  .sub{margin:0 0 12px; color:var(--muted)}
+  .notes{margin:0 0 18px 20px; color:var(--muted)}
+  .btn{
+    appearance:none; border:1px solid var(--fg); background:transparent; color:var(--fg);
+    padding:10px 14px; border-radius:6px; font-weight:600; cursor:pointer;
+  }
+  .btn.ghost{opacity:.5}
+  .btn:not(:disabled).ghost{opacity:1}
+  
+  /* Shop head */
+  .shop-head{
+    display:flex; align-items:center; justify-content:space-between;
+    border-bottom:1px solid var(--line); padding-bottom:8px; margin-bottom:12px;
+  }
+  
+  /* Rows / Catalog grid look */
+  .rows{display:flex; flex-direction:column; gap:24px}
+  .row{display:grid; grid-template-columns: repeat(5, 1fr); border-top:1px solid var(--line); border-left:1px solid var(--line)}
+  .cell{
+    min-height:170px; padding:10px; border-right:1px solid var(--line); border-bottom:1px solid var(--line);
+    display:flex; flex-direction:column; gap:6px; justify-content:space-between;
+  }
+  .no{font-size:12px; color:var(--muted)}
+  .figure{
+    flex:1; border:1px solid var(--line); background:#f6f6f6;
+    display:flex; align-items:center; justify-content:center; font-size:12px; color:#9a9a9a;
+    
+  }
+  .figure img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .name{font-size:14px}
+  .caption{font-size:12px; color:var(--muted)}
+  .select{
+    margin-top:6px; width:100%;
+    border:1px solid var(--fg); background:#fff; color:#000; padding:6px 8px; border-radius:4px;
+  }
+  .cell.selected{background:#fafafa}
+  .cell.selected .select{background:#000; color:#fff}
+  
+  /* title */
+  .cat-title{
+    font-size:14px; font-weight:700; margin:6px 0 8px;
+  }
+  
+  /* cap */
+  .footnote{color:var(--muted); font-size:12px; margin-top:10px;}
+  
+  /* receiptt */
+  .receipt{
+    max-width:520px; margin:24px auto; border:1px solid var(--fg); padding:16px; background:#fff;
+  }
+  .r-head{display:flex; justify-content:space-between; align-items:center; margin-bottom:8px}
+  .r-table{border-top:1px solid var(--fg); border-bottom:1px solid var(--fg); margin:8px 0}
+  .r-line{display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px dotted #000;}
+  .r-line:last-child{border-bottom:0}
+  .center{text-align:center; margin-top:8px}
+  
+  
+  @media (max-width: 920px){
+    .row{grid-auto-flow:column; grid-auto-columns:minmax(180px, 1fr); overflow-x:auto}
+  }
+  

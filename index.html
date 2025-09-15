@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inventory of Rhea</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section id="intro" class="screen active">
+    <div class="intro-wrap">
+      <h1 class="title">An inventory of rhea!</h1>
+      <p class="sub">Shop till you drop. add to cart whatever you feel rhea is like and get a score at checkout.</p>
+      <ol class="notes">
+        <li>pick <b>one</b> from each category</li>
+        <li>scroll horizontally on smaller screens</li>
+        <li>click <b>proceed</b> when your cart shows 5/5</li>
+      </ol>
+      <button id="startBtn" class="btn">start</button>
+    </div>
+  </section>
+
+
+  <section id="shop" class="screen">
+    <header class="shop-head">
+      <div>Cart <span id="pickedCount">0</span>/5</div>
+      <button id="proceedBtn" class="btn ghost" disabled>proceed →</button>
+    </header>
+
+    <div id="rows" class="rows"></div>
+    <footer class="footnote">1 pick per row • numbered like a catalog</footer>
+  </section>
+
+
+  <section id="receipt" class="screen">
+    <div class="receipt" id="receiptBox"></div>
+    <div class="center"><button id="againBtn" class="btn">shop again</button></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
